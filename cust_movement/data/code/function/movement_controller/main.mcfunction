@@ -24,7 +24,7 @@ scoreboard players operation _vz var /= temp var
 scoreboard players operation _vy var -= #32 var
 
 scoreboard players set temp var 150
-execute if score _jump var matches 1 run scoreboard players set _vy var 500
+#execute if score _jump var matches 1 run scoreboard players set _vy var 500
 # End of example code
 
 function code:movement_controller/set_velocity
